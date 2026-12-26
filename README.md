@@ -34,6 +34,8 @@ images/
 2. Oppdater lenkene i HTML-filene, f.eks. fra `files/2026/kampanjemateriale/…`
    til `files/2027/kampanjemateriale/…`. Lenken må være helt lik filnavnet,
    også store og små bokstaver.
+   Bruk enkle filnavn: små bokstaver, tall og bindestrek, uten mellomrom og
+   æ, ø, å (f.eks. `tenn-lys-for-pakistan.pdf`).
 3. La lenker til `felles/` stå. De gjelder hvert år.
 4. Søk etter det gamle årstallet i HTML-filene for å finne tekst og lenker som gjenstår.
 5. Lag mapper for året etter. Git lagrer ikke tomme mapper, så de tomme
