@@ -47,6 +47,7 @@
           <li><a href="prosjektet.html">Om prosjektet</a></li>
           <li><a href="organisasjonen.html">Om organisasjonen</a></li>
           <li><a href="materiale.html">Materiale</a></li>
+          <li><a href="tidligere-aksjoner.html">Tidligere aksjoner</a></li>
           <li><a href="om-oss.html"aria-current="page">Om oss</a></li>
         </ul>
 
@@ -75,54 +76,97 @@
   </section>
 
   <!-- ==========================================================
-       OM GRUPPEN/MENIGHETEN
-       BYTT UT: tekst om hvem dere er og hvorfor dere gjør dette.
+       HVA GJØR VI – ikoner og bokser som kan åpnes
+       BYTT UT: overskrift, kort tekst og punktene i hver
+       <details class="work-item">. Den med "open" er åpen når siden
+       lastes. Lik "name" gjør at bare én er åpen om gangen.
   =========================================================== -->
   <section class="section section--cream">
-    <div class="container">
-    <div class="section-head">
-    <p class="eyebrow">Hva gjør vi?</p>
-    <h2>Vårt faste arbeid</h2>
-    <p>
-      I lys av utvalgets formål har det følgende faste oppgaver:
-    </p>
-  </div>
+    <div class="container work-layout">
 
-  <div class="grid grid">
+      <div class="work-intro">
+        <p class="eyebrow">Hva gjør vi?</p>
+        <h2>Vårt faste arbeid</h2>
+        <p>
+          Adventsaksjonen er det mest synlige vi gjør, men arbeidet pågår hele året.
+          Trykk på et område for å se hva vi jobber med.
+        </p>
+      </div>
 
-    <div class="card">
-      <h3>Informasjonsarbeid</h3>
-      <ul>
-        <li>Skrive artikler for NUKs blader og nuk.no</li>
-        <li>Skrive innlegg på sosiale medier</li>
-        <li>Utvikle, designe og produsere engasjerende materiale til Adventsaksjonen</li>
-        <li>Holde kurs i sosiallæren og om globale spørsmål</li>
-      </ul>
+      <div class="work-list">
+
+        <details class="work-item" name="arbeid" open>
+          <summary>
+            <span class="work-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m3 11 18-5v12L3 14v-3Z" />
+                <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+              </svg>
+            </span>
+            <span class="work-title">
+              <h3>Informasjonsarbeid</h3>
+              <span>Vi skriver, lager materiell og holder kurs.</span>
+            </span>
+            <span class="toggle-arrow" aria-hidden="true"></span>
+          </summary>
+          <ul>
+            <li>Skrive artikler for NUKs blader og nuk.no</li>
+            <li>Skrive innlegg på sosiale medier</li>
+            <li>Utvikle, designe og produsere engasjerende materiale til Adventsaksjonen</li>
+            <li>Holde kurs i sosiallæren og om globale spørsmål</li>
+          </ul>
+        </details>
+
+        <details class="work-item" name="arbeid">
+          <summary>
+            <span class="work-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 9c1.7-1.6 2.6-2.9 2.6-4.2C14.6 3.4 13.3 2.5 12 1.5c-1.3 1-2.6 1.9-2.6 3.3C9.4 6.1 10.3 7.4 12 9Z" />
+                <path d="M12 9v2.5" />
+                <path d="M8.5 11.5h7V21h-7z" />
+                <path d="M5 21h14" />
+              </svg>
+            </span>
+            <span class="work-title">
+              <h3>Aksjonsrettet arbeid</h3>
+              <span>Vi planlegger aksjonen og engasjerer folk over hele landet.</span>
+            </span>
+            <span class="toggle-arrow" aria-hidden="true"></span>
+          </summary>
+          <ul>
+            <li>Arrangere informasjonsdag om Adventsaksjonen</li>
+            <li>Planlegge, gjennomføre og evaluere Adventsaksjonen</li>
+            <li>Engasjere lokallag, menigheter og kateketer og inspirere dem til å ta del i karitativt arbeid, både i forbindelse med Adventsaksjonen og ellers gjennom året</li>
+            <li>Sikre at alle som ønsker å engasjere seg har ressurser og materiell til det</li>
+          </ul>
+        </details>
+
+        <details class="work-item" name="arbeid">
+          <summary>
+            <span class="work-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="8" r="3.5" />
+                <path d="M2.5 20a6.5 6.5 0 0 1 13 0" />
+                <path d="M16 4.8a3.5 3.5 0 0 1 0 6.4" />
+                <path d="M18 14.3a6.5 6.5 0 0 1 3.5 5.7" />
+              </svg>
+            </span>
+            <span class="work-title">
+              <h3>Samarbeid med aktuell organisasjon</h3>
+              <span>Vi finner prosjektet og følger det opp hele veien.</span>
+            </span>
+            <span class="toggle-arrow" aria-hidden="true"></span>
+          </summary>
+          <ul>
+            <li>Velge prosjekter som skal legges fram for NUKs landsmøte</li>
+            <li>Følge opp og implementere samarbeidsavtalen mellom NUK og det utvalgte prosjektet</li>
+            <li>Sikre godt samarbeid med det utvalgte prosjektet, både før, under og etter Adventsaksjonen gjennom kontinuerlig kommunikasjon og forventningsavklaring</li>
+            <li>Sørge for gode økonomiske rutiner knyttet til aksjonen og oppfølging av hvordan de innsamlede midlene er brukt i etterkant av aksjonen</li>
+          </ul>
+        </details>
+
+      </div>
     </div>
-
-    <div class="card">
-      <h3>Aksjonsrettet arbeid</h3>
-      <ul>
-        <li>Arrangere informasjonsdag om Adventsaksjonen</li>
-        <li>Planlegge, gjennomføre og evaluere Adventsaksjonen</li>
-        <li>Engasjere lokallag, menigheter og kateketer og inspirere dem til å ta del i karitativt arbeid, både i forbindelse med Adventsaksjonen og ellers gjennom året</li>
-        <li>Sikre at alle som ønsker å engasjere seg har ressurser og materiell til det</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3>Samarbeid med aktuell organisasjon</h3>
-      <ul>
-        <li>Velge prosjekter som skal legges fram for NUKs landsmøte</li>
-        <li>Følge opp og implementere samarbeidsavtalen mellom NUK og det utvalgte prosjektet</li>
-        <li>Sikre godt samarbeid med det utvalgte prosjektet, både før, under og etter Adventsaksjonen gjennom kontinuerlig kommunikasjon og forventningsavklaring</li>
-        <li>Sørge for gode økonomiske rutiner knyttet til aksjonen og oppfølging av hvordan de innsamlede midlene er brukt i etterkant av aksjonen</li>
-      </ul>
-    </div>
-
-  </div>
-
-</div>
   </section>
 
   <!-- ==========================================================
@@ -340,6 +384,7 @@
             <li><a href="index.html">Hjem</a></li>
             <li><a href="prosjektet.html">Om prosjektet</a></li>
             <li><a href="organisasjonen.html">Om organisasjonen</a></li>
+            <li><a href="tidligere-aksjoner.html">Tidligere aksjoner</a></li>
             <li><a href="om-oss.html">Om oss</a></li>
           </ul>
         </div>
