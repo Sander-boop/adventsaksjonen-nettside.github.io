@@ -358,7 +358,7 @@ p {
   stroke: var(--cream);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1080px) {
   .nav-toggle {
     display: block;
   }
@@ -858,7 +858,7 @@ p {
 }
 
 /* --------------------------------------------------------------------------
-   16. VÅRT FASTE ARBEID (brukes på "Om oss")
+   16. BOKSER SOM KAN ÅPNES (brukes på "Om oss" og "Tidligere aksjoner")
 -------------------------------------------------------------------------- */
 .work-layout {
   display: grid;
@@ -987,4 +987,122 @@ p {
   .work-item ul {
     padding: 0.2rem 1.1rem 1.3rem;
   }
+}
+
+/* Årstall i stedet for ikon, og bilder i boksene ("Tidligere aksjoner") */
+.work-icon--year {
+  width: 72px;
+  height: 72px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.work-body {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 0.4rem 1.5rem 1.6rem;
+}
+
+.work-body > :first-child:nth-last-child(2) {
+  grid-column: span 2; /* bredere tekst når det bare er ett bilde */
+}
+
+.work-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.work-photo--poster img {
+  aspect-ratio: auto;
+}
+
+.work-photo figcaption,
+.photo-grid figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 800px) {
+  .work-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .work-body > :first-child:nth-last-child(2) {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .work-icon--year {
+    width: 56px;
+    height: 56px;
+    font-size: 1rem;
+  }
+
+  .work-body {
+    padding: 0.2rem 1.1rem 1.3rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   17. BILDERUTENETT OG ÅRSTABELL
+-------------------------------------------------------------------------- */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+@media (max-width: 800px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.btn--dark {
+  border-color: var(--midnight);
+  color: var(--midnight);
+}
+
+.year-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.year-table th,
+.year-table td {
+  padding: 0.85rem 1rem 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+
+.year-table thead th {
+  color: var(--mist);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.year-table tbody th {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.year-table th:last-child,
+.year-table td:last-child {
+  padding-right: 0;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
