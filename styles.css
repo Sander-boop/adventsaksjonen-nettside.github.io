@@ -358,7 +358,7 @@ p {
   stroke: var(--cream);
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 760px) {
   .nav-toggle {
     display: block;
   }
