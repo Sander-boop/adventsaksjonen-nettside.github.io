@@ -1009,6 +1009,26 @@ p {
   grid-column: span 2; /* bredere tekst når det bare er ett bilde */
 }
 
+/* Fire bilder: teksten til venstre, bildene to og to til høyre */
+.work-body--many {
+  grid-template-columns: 1.4fr repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.work-body--many > :first-child {
+  grid-row: span 2;
+}
+
+.work-body h4 {
+  margin: 1.2rem 0 0.4rem;
+  font-size: 1.15rem;
+}
+
+.work-body ul {
+  padding: 0;
+  margin-bottom: 1em;
+}
+
 .work-photo img {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -1028,12 +1048,17 @@ p {
 }
 
 @media (max-width: 800px) {
-  .work-body {
+  .work-body,
+  .work-body--many {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .work-body > :first-child:nth-last-child(2) {
     grid-column: auto;
+  }
+
+  .work-body--many > :first-child {
+    grid-row: auto;
   }
 }
 
