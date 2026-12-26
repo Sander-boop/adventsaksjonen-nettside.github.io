@@ -9,17 +9,19 @@
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   FONT LOADING
+   SKRIFTTYPER
    --------------------------------------------------------------------------
-   - `Open Sans` is loaded from Google Fonts below (free).
-   - `Cocon Pro` and `Bricolage Grotesque` are commercial / custom fonts and
-     must be provided by you (self-hosted .woff2 files) or loaded via a
-     webfont service (Adobe Fonts, etc.). See the example @font-face rules
-     commented out below — place font files under a `fonts/` folder.
-*/
+   - Open Sans og Bricolage Grotesque (smal variant) hentes gratis fra
+     Google Fonts under.
+   - Cocon Pro er en kommersiell skrift og må legges inn av dere. Uten den
+     brukes Fraunces i overskriftene. Slik tar dere den i bruk:
+       1. Legg fontfilen i mappen "fonts/" (sjekk at lisensen dekker nettbruk).
+       2. Fjern kommentartegnene rundt @font-face-blokken under.
+-------------------------------------------------------------------------- */
 
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@24,75,400..700&family=Open+Sans:wght@300;400;600;700&display=swap');
 
+/*
 @font-face {
   font-family: 'Cocon Pro';
   src: url('fonts/Cocon-Regular-Font.woff2') format('woff2');
@@ -27,13 +29,7 @@
   font-style: normal;
   font-display: swap;
 }
-@font-face {
-  font-family: 'Bricolage Grotesque';
-  src: url('fonts/BricolageGrotesque_24pt_Condensed-Regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
+*/
 
 
 /* --------------------------------------------------------------------------
