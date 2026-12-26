@@ -857,3 +857,134 @@ p {
   }
 }
 
+/* --------------------------------------------------------------------------
+   16. VÅRT FASTE ARBEID (brukes på "Om oss")
+-------------------------------------------------------------------------- */
+.work-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.work-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.work-item {
+  background-color: var(--paper);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.work-item:hover,
+.work-item[open] {
+  border-color: var(--gold);
+  box-shadow: 0 10px 28px -18px rgba(58, 30, 77, 0.5);
+}
+
+.work-item summary {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.3rem 1.5rem;
+  cursor: pointer;
+  list-style: none;
+  border-radius: var(--radius);
+}
+
+.work-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.work-item summary:focus-visible {
+  outline: 3px solid var(--rebecca-purple);
+  outline-offset: 2px;
+}
+
+.work-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--cream);
+  color: var(--rebecca-purple);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.work-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* Ikonet "tennes" når boksen er åpen */
+.work-item[open] .work-icon {
+  background-color: var(--midnight);
+  color: var(--gold);
+}
+
+.work-title {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.work-title h3 {
+  margin-bottom: 0.15em;
+}
+
+.work-item[open] .toggle-arrow {
+  transform: rotate(225deg);
+  margin-top: 5px;
+}
+
+.work-item ul {
+  list-style: none;
+  display: grid;
+  gap: 0.8rem;
+  padding: 0.2rem 1.5rem 1.6rem calc(1.5rem + 56px + 1.2rem);
+}
+
+.work-item li {
+  position: relative;
+  padding-left: 1.3rem;
+  line-height: 1.55;
+}
+
+.work-item li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+@media (max-width: 800px) {
+  .work-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .work-item summary {
+    padding: 1.1rem;
+    gap: 0.9rem;
+  }
+
+  .work-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .work-item ul {
+    padding: 0.2rem 1.1rem 1.3rem;
+  }
+}
